@@ -1,0 +1,1 @@
+Figma design for MercanDex kan findes her - [Figma](https://www.figma.com/design/1tSIEkxLEoTLvBb3vSxSMN/MercanDex?node-id=0-1&node-type=CANVAS&t=OIh9fUH7y4IJv53q-0)
